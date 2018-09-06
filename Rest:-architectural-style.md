@@ -1,3 +1,8 @@
+## Content 
+1. Definition
+2. Request
+3. HTTP Methods
+4. Endpoint
 ## Definition
 Representational State Transfer is a architectural style to develop web services.
 ## Request
@@ -6,7 +11,7 @@ Request will make through an URL
 * HTML
 * JSON
 * XML
-## Methods
+## HTTP Methods
 * Get: get information from the Data Store
 * Put: replace/update information from the data store
 * Post: create and store new information
