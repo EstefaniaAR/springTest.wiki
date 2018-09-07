@@ -7,9 +7,9 @@
 6. [Repository](#repository)
 7. [Controller](#controller)
 8. [Annotations](#annotations)
-8.1 [Repository](1-repository)
-8.3 [Entity](2-entity)
-8.3 [RestController](3-restcontroller)
+8.1 [Repository](#1-repository)
+8.3 [Entity](#2-entity)
+8.3 [RestController](#3-restcontroller)
 
 
 # Definition
