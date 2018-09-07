@@ -45,3 +45,6 @@ A controller is a class which contains methods identified by a path(endpoint) to
 * @PostMapping: it is used to map a post request. it indicates that a method will be a post request
 * @PutMapping: it is used to map a put request. it indicates that a method will be a put request
 * @DeleteMapping: it is used to map a delete request. it indicates that a method will be a delete request
+* @RequestBody: the method will receive an object as a parameter 
+* @PathVariable: the method will receive a simple parameter in the form: /request/form/{var}. Example: /getEmployee/1
+* @RequestParam: the method will receive a simple parameter in the form: /request/form?id=1. Example: /getEmployee?id=1
